@@ -7561,7 +7561,7 @@
   },
   "a and c fuels limited": {
     "Organisation Name": "A and C Fuels Limited",
-    "Town/City": "Loughborough",
+    "Town/City": "Birstall",
     "County": "United Kingdom",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -24695,13 +24695,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "adl care": {
-    "Organisation Name": "ADL CARE",
-    "Town/City": "Leeds",
-    "County": "Leeds",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "adl global limited": {
     "Organisation Name": "ADL Global Limited",
     "Town/City": "London",
@@ -25637,6 +25630,13 @@
     "Organisation Name": "Advance engineering uk ltd",
     "Town/City": "kings lynn",
     "County": "Norfolk",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "advance flooring solutions ltd": {
+    "Organisation Name": "ADVANCE FLOORING SOLUTIONS LTD",
+    "Town/City": "Bellshill",
+    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -27534,13 +27534,6 @@
     "Organisation Name": "AESC UK PLANT 1 LIMITED",
     "Town/City": "Sunderland",
     "County": "Tyne and Wear",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "aesg ltd": {
-    "Organisation Name": "AESG Ltd",
-    "Town/City": "City of London",
-    "County": "Greater London",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -34705,6 +34698,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "ak247 homes limited": {
+    "Organisation Name": "AK247 HOMES LIMITED",
+    "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "aka europe limited": {
     "Organisation Name": "AKA Europe Limited",
     "Town/City": "London",
@@ -34759,7 +34759,7 @@
     "Town/City": "Leicester",
     "County": "Leicestershire",
     "Type & Rating": "",
-    "Route": "Worker (B rating)"
+    "Route": "Worker (A rating)"
   },
   "akaba social uk ltd": {
     "Organisation Name": "Akaba Social UK Ltd",
@@ -43591,13 +43591,6 @@
   "allsop llp": {
     "Organisation Name": "Allsop LLP",
     "Town/City": "London",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "allspace furnishings ltd": {
-    "Organisation Name": "ALLSPACE FURNISHINGS LTD",
-    "Town/City": "Manchester",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -54963,13 +54956,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "ankh houses ltd": {
-    "Organisation Name": "ANKH HOUSES LTD",
-    "Town/City": "London",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "ankorstore ltd": {
     "Organisation Name": "Ankorstore Ltd",
     "Town/City": "London",
@@ -55334,13 +55320,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "anne zamora limited": {
-    "Organisation Name": "ANNE ZAMORA LIMITED",
-    "Town/City": "BARKING",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "anne's day ltd": {
     "Organisation Name": "Anne's Day Ltd",
     "Town/City": "London",
@@ -55444,14 +55423,14 @@
     "Town/City": "Belfast",
     "County": "",
     "Type & Rating": "Worker (A rating)",
-    "Route": "Global Business Mobility: Senior or Specialist Worker"
+    "Route": "Skilled Worker"
   },
   "anomaly uk limited": {
     "Organisation Name": "Anomaly UK Limited",
     "Town/City": "London",
     "County": "",
     "Type & Rating": "Worker (A rating)",
-    "Route": "Global Business Mobility: Senior or Specialist Worker"
+    "Route": "Skilled Worker"
   },
   "anondo bazar ltd t/a anondo bazar": {
     "Organisation Name": "Anondo Bazar Ltd T/A Anondo Bazar",
@@ -56527,13 +56506,6 @@
   "antworks solutions limited": {
     "Organisation Name": "AntWorks Solutions Limited",
     "Town/City": "London",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "antylles ltd": {
-    "Organisation Name": "Antylles Ltd",
-    "Town/City": "Glastonbury",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -59581,7 +59553,7 @@
     "Town/City": "London",
     "County": "",
     "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
+    "Route": "Global Business Mobility: Senior or Specialist Worker"
   },
   "appsy logistics limited": {
     "Organisation Name": "APPSY LOGISTICS LIMITED",
@@ -63850,13 +63822,6 @@
     "Organisation Name": "ARIA GRACE LIMITED",
     "Town/City": "London",
     "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "aria healthcare group ltd": {
-    "Organisation Name": "Aria Healthcare Group Ltd",
-    "Town/City": "Colchester",
-    "County": "Essex",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -103186,13 +103151,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "bespoke hotels (isis) 2 limited": {
-    "Organisation Name": "Bespoke Hotels (ISIS) 2 Limited",
-    "Town/City": "Warrington",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "bespoke inns 2020 limited": {
     "Organisation Name": "Bespoke Inns 2020 Limited",
     "Town/City": "Derby",
@@ -103658,13 +103616,6 @@
   "best in care ltd t/a clarity homecare bradford": {
     "Organisation Name": "Best in Care Ltd T/A Clarity Homecare Bradford",
     "Town/City": "Leeds",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "best in city ltd": {
-    "Organisation Name": "BEST IN CITY LTD",
-    "Town/City": "London",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -107365,13 +107316,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "big healthcare limited": {
-    "Organisation Name": "BIG HEALTHCARE LIMITED",
-    "Town/City": "Stoke-On-Trent",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "big hearts community trust": {
     "Organisation Name": "Big Hearts Community Trust",
     "Town/City": "Edinburgh",
@@ -107925,13 +107869,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "bilash restaurant & takeaway limited": {
-    "Organisation Name": "BILASH RESTAURANT & TAKEAWAY LIMITED",
-    "Town/City": "Lichfield",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "bilash spice": {
     "Organisation Name": "BILASH SPICE",
     "Town/City": "Burton upon Trent",
@@ -108307,13 +108244,6 @@
     "Organisation Name": "BILLYS GOLDEN FISH & CHIPS LTD",
     "Town/City": "Jarrow",
     "County": "Tyne & Wear",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "bilston balti (wm) ltd (trading as bilston balti)": {
-    "Organisation Name": "BILSTON BALTI (WM) LTD (Trading as Bilston Balti)",
-    "Town/City": "Wolverhampton",
-    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -115338,13 +115268,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "blue marble research limited": {
-    "Organisation Name": "Blue Marble Research Limited",
-    "Town/City": "Wells",
-    "County": "Somerset",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "blue marine foundation": {
     "Organisation Name": "Blue Marine Foundation",
     "Town/City": "London",
@@ -119300,13 +119223,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "bombaywalla ltd t/a bombaywalla indian street kitchen": {
-    "Organisation Name": "BOMBAYWALLA LTD T/A BOMBAYWALLA INDIAN STREET KITCHEN",
-    "Town/City": "GLASGOW",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "bombora wave power europe ltd.": {
     "Organisation Name": "Bombora Wave Power Europe Ltd.",
     "Town/City": "Pembroke Dock",
@@ -121501,6 +121417,13 @@
   "boulebar uk ltd": {
     "Organisation Name": "Boulebar UK LTD",
     "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "boulevard construction limited": {
+    "Organisation Name": "Boulevard Construction Limited",
+    "Town/City": "Woodford Green",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -125968,6 +125891,13 @@
     "Organisation Name": "Brickendon Consulting Limited",
     "Town/City": "LONDON",
     "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "bricket wood care limited": {
+    "Organisation Name": "Bricket Wood Care Limited",
+    "Town/City": "Bricketwood",
+    "County": "Hertfordshire",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -130878,13 +130808,6 @@
     "Type & Rating": "Essex",
     "Route": "Worker (A rating)"
   },
-  "bronx properties- gloucester": {
-    "Organisation Name": "Bronx Properties- Gloucester",
-    "Town/City": "Gloucester",
-    "County": "Gloucestershire",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "bronze ni limited": {
     "Organisation Name": "Bronze NI Limited",
     "Town/City": "Keady",
@@ -131148,13 +131071,6 @@
     "Organisation Name": "BROOKHAVEN CARE LIMITED",
     "Town/City": "CATERHAM",
     "County": "SURREY",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "brookhouse contracts limited": {
-    "Organisation Name": "Brookhouse Contracts Limited",
-    "Town/City": "South Ruislip",
-    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -142169,6 +142085,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Global Business Mobility: Senior or Specialist Worker"
   },
+  "calmh uk": {
+    "Organisation Name": "CALMH UK",
+    "Town/City": "Stoke on Trent",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "calnex solutions plc": {
     "Organisation Name": "Calnex Solutions plc",
     "Town/City": "Belfast",
@@ -144738,13 +144661,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "cannon children services ltd": {
-    "Organisation Name": "Cannon Children Services Ltd",
-    "Town/City": "Canterbury",
-    "County": "Kent",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "cannon corporate limited": {
     "Organisation Name": "Cannon Corporate Limited",
     "Town/City": "London",
@@ -145732,13 +145648,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "capital markets elite group (uk) limited": {
-    "Organisation Name": "Capital Markets Elite Group (UK) Limited",
-    "Town/City": "London",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "capital markets trading uk llp": {
     "Organisation Name": "Capital Markets Trading UK LLP",
     "Town/City": "London",
@@ -145878,13 +145787,6 @@
     "County": "",
     "Type & Rating": "Temporary Worker (A rating)",
     "Route": "Creative Worker"
-  },
-  "capital training and development network": {
-    "Organisation Name": "CAPITAL TRAINING AND DEVELOPMENT NETWORK",
-    "Town/City": "London",
-    "County": "",
-    "Type & Rating": "Temporary Worker (A rating)",
-    "Route": "Charity Worker"
   },
   "capital union holding limited": {
     "Organisation Name": "Capital Union Holding Limited",
@@ -149809,6 +149711,13 @@
   "cargocorp uk ltd": {
     "Organisation Name": "Cargocorp UK Ltd",
     "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "cargonest transport ltd": {
+    "Organisation Name": "CARGONEST TRANSPORT LTD",
+    "Town/City": "SUNDERLAND",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -162266,13 +162175,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "cheek by jowl theatre company limited": {
-    "Organisation Name": "Cheek by Jowl Theatre Company Limited",
-    "Town/City": "London",
-    "County": "",
-    "Type & Rating": "Temporary Worker (A rating)",
-    "Route": "Creative Worker"
-  },
   "cheeky monkey london ltd": {
     "Organisation Name": "CHEEKY MONKEY LONDON LTD",
     "Town/City": "Watford",
@@ -163539,6 +163441,13 @@
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
+  },
+  "cherry tree cricket club": {
+    "Organisation Name": "Cherry Tree Cricket Club",
+    "Town/City": "Blackburn",
+    "County": "Lancashire",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "International Sportsperson"
   },
   "cherry tree lodge private residential care home": {
     "Organisation Name": "Cherry Tree Lodge Private Residential Care Home",
@@ -186367,13 +186276,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "constructions 4 all ltd": {
-    "Organisation Name": "CONSTRUCTIONS 4 ALL LTD",
-    "Town/City": "Bradford",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "constructions r us ltd": {
     "Organisation Name": "CONSTRUCTIONS R US LTD",
     "Town/City": "Northwood",
@@ -191606,7 +191508,7 @@
   "country court care homes 11 opco limited": {
     "Organisation Name": "Country Court Care Homes 11 OpCo Limited",
     "Town/City": "Peterborough",
-    "County": "",
+    "County": "Peterborough",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -195523,13 +195425,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "crescent start builders ltd": {
-    "Organisation Name": "Crescent Start Builders Ltd",
-    "Town/City": "Luton",
-    "County": "Bedfordshire",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "crescent stone ltd": {
     "Organisation Name": "CRESCENT STONE LTD",
     "Town/City": "Hounslow",
@@ -196169,13 +196064,6 @@
   },
   "crispy dosa kitchen limited": {
     "Organisation Name": "CRISPY DOSA KITCHEN LIMITED",
-    "Town/City": "Reading",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "crispy dosa rea limited": {
-    "Organisation Name": "Crispy Dosa Rea Limited",
     "Town/City": "Reading",
     "County": "",
     "Type & Rating": "Worker (A rating)",
@@ -211812,6 +211700,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "decoded limited": {
+    "Organisation Name": "Decoded Limited",
+    "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "decodestoresuk limited t/a best mart": {
     "Organisation Name": "DECODESTORESUK LIMITED T/A BEST MART",
     "Town/City": "London",
@@ -219061,13 +218956,6 @@
     "Organisation Name": "DHAYAN MAINTENANCE SERVICES LIMITED",
     "Town/City": "Kingston Upon Thames",
     "County": "Surrey",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "dhc midlands ltd": {
-    "Organisation Name": "DHC Midlands Ltd",
-    "Town/City": "Dudley",
-    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -232035,13 +231923,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "drishti international ltd t/a chokhat": {
-    "Organisation Name": "DRISHTI INTERNATIONAL LTD T/A CHOKHAT",
-    "Town/City": "Slough",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "drisk.ai limited": {
     "Organisation Name": "dRISK.ai Limited",
     "Town/City": "London",
@@ -233306,6 +233187,13 @@
     "Organisation Name": "DSSB Industries Limited",
     "Town/City": "Halesowen",
     "County": "West Midlands",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "dssb merry hill ltd t/a guardian jewellery": {
+    "Organisation Name": "DSSB Merry Hill Ltd T/A Guardian Jewellery",
+    "Town/City": "West Midlands",
+    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -242021,7 +241909,7 @@
     "Organisation Name": "ECE Expert Care Limited",
     "Town/City": "Rotherham",
     "County": "South Yorkshire",
-    "Type & Rating": "Worker (B rating)",
+    "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
   "ece london ltd": {
@@ -254218,13 +254106,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "emmy shop ltd": {
-    "Organisation Name": "Emmy Shop Ltd",
-    "Town/City": "Sheffield",
-    "County": "South Yorkshire",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "emoi supply limited": {
     "Organisation Name": "Emoi Supply Limited",
     "Town/City": "London",
@@ -257603,13 +257484,6 @@
     "Organisation Name": "Ennea Capital Partners UK Ltd",
     "Town/City": "London",
     "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "ennis enterprises ltd": {
-    "Organisation Name": "Ennis Enterprises Ltd",
-    "Town/City": "Holywood",
-    "County": "Down",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -275211,13 +275085,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "family circles services ltd": {
-    "Organisation Name": "Family Circles Services Ltd",
-    "Town/City": "Herefordshire",
-    "County": "Herefordshire",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "family confident limited": {
     "Organisation Name": "Family Confident Limited",
     "Town/City": "Edinburgh",
@@ -276538,13 +276405,6 @@
     "Organisation Name": "Farsound Aviation Limited",
     "Town/City": "Brentwood",
     "County": "Essex",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "farthest gate ltd": {
-    "Organisation Name": "Farthest Gate Ltd",
-    "Town/City": "London",
-    "County": "Please select..",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -287916,6 +287776,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "flow model management ltd": {
+    "Organisation Name": "FLOW MODEL MANAGEMENT LTD",
+    "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Temporary Worker (A rating)",
+    "Route": "Creative Worker"
+  },
   "flow neuroscience ltd": {
     "Organisation Name": "Flow Neuroscience Ltd",
     "Town/City": "London",
@@ -291511,13 +291378,6 @@
     "Organisation Name": "Forever Manchester",
     "Town/City": "Manchester",
     "County": "Greater Manchester",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "forever warm homes limited": {
-    "Organisation Name": "FOREVER WARM HOMES LIMITED",
-    "Town/City": "Newtownhamilton",
-    "County": "NEWRY",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -296760,13 +296620,6 @@
   "freya biotechnology international limited": {
     "Organisation Name": "FREYA BIOTECHNOLOGY INTERNATIONAL LIMITED",
     "Town/City": "London",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "freyda limited": {
-    "Organisation Name": "Freyda Limited",
-    "Town/City": "Bristol",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -303509,7 +303362,7 @@
     "Organisation Name": "GALL ZEIDLER CONSULTANTS - UK",
     "Town/City": "LTD",
     "County": "Croydon",
-    "Type & Rating": "",
+    "Type & Rating": "Surrey",
     "Route": "Worker (A rating)"
   },
   "galla trading limited": {
@@ -311251,13 +311104,6 @@
     "Organisation Name": "Gigaclear Limited",
     "Town/City": "Abingdon",
     "County": "Oxfordshire",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "gigaclear plc": {
-    "Organisation Name": "GIGACLEAR PLC",
-    "Town/City": "ABINGDON",
-    "County": "OXON",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -321572,6 +321418,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Tier 2 Ministers of Religion"
   },
+  "goodson associates": {
+    "Organisation Name": "Goodson Associates",
+    "Town/City": "Edinburgh",
+    "County": "Choose State",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "goodstart ltd": {
     "Organisation Name": "GOODSTART LTD",
     "Town/City": "LONDON",
@@ -326675,13 +326528,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "green county ltd": {
-    "Organisation Name": "Green County Ltd",
-    "Town/City": "Ilford",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "green cross ltd": {
     "Organisation Name": "Green Cross Ltd",
     "Town/City": "Shepherds Bush",
@@ -330312,13 +330158,6 @@
     "Organisation Name": "Group Consultations Ltd",
     "Town/City": "Glasgow",
     "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "group entertainer ltd t/a summer house bar & grill": {
-    "Organisation Name": "GROUP ENTERTAINER LTD T/A SUMMER HOUSE BAR & GRILL",
-    "Town/City": "BIRMINGHAM",
-    "County": "WEST MIDLANDS",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -334071,13 +333910,6 @@
     "Organisation Name": "GUSTO MILANO LIMITED",
     "Town/City": "Cambridge",
     "County": "Cambridgeshire",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "gusto restaurants limited t/a gusto italian": {
-    "Organisation Name": "Gusto Restaurants Limited T/A Gusto Italian",
-    "Town/City": "Knutsford",
-    "County": "Cheshire",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -339198,6 +339030,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "hammersmith preschool willows limited": {
+    "Organisation Name": "Hammersmith Preschool Willows Limited",
+    "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "hammerson plc": {
     "Organisation Name": "Hammerson Plc",
     "Town/City": "London",
@@ -341500,6 +341339,13 @@
     "County": "",
     "Type & Rating": "Temporary Worker (A rating)",
     "Route": "Charity Worker"
+  },
+  "harbor lights entertainment (uk) limited": {
+    "Organisation Name": "Harbor Lights Entertainment (UK) Limited",
+    "Town/City": "Nottingham",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
   },
   "harborne academy": {
     "Organisation Name": "Harborne Academy",
@@ -359652,6 +359498,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "holiday inn london luton north": {
+    "Organisation Name": "Holiday Inn London Luton North",
+    "Town/City": "Luton",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "holiday money exchange ltd": {
     "Organisation Name": "Holiday Money Exchange Ltd",
     "Town/City": "London",
@@ -362886,13 +362739,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "hope inns llp": {
-    "Organisation Name": "Hope Inns LLP",
-    "Town/City": "Horsham",
-    "County": "West Sussex",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "hope lighting solutions ltd": {
     "Organisation Name": "HOPE LIGHTING SOLUTIONS LTD",
     "Town/City": "Hounslow",
@@ -364379,7 +364225,7 @@
   },
   "hotic shoes limited": {
     "Organisation Name": "Hotic Shoes Limited",
-    "Town/City": "Hertfordshire",
+    "Town/City": "Watford",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Global Business Mobility: UK Expansion Worker"
@@ -364821,6 +364667,13 @@
   "house of kaila's ltd": {
     "Organisation Name": "House of Kaila's Ltd",
     "Town/City": "Sutton",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "house of kelly consulting ltd": {
+    "Organisation Name": "House of Kelly Consulting Ltd",
+    "Town/City": "Lutterworth",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -373969,9 +373822,9 @@
   },
   "idemitsu europe ltd": {
     "Organisation Name": "Idemitsu Europe Ltd",
-    "Town/City": "Bexley",
-    "County": "Kent",
-    "Type & Rating": "Worker (UK Expansion Worker: Provisional )",
+    "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
     "Route": "Global Business Mobility: UK Expansion Worker"
   },
   "idems international community interest company": {
@@ -374958,13 +374811,6 @@
     "Organisation Name": "Ignite Marketing UK Limited",
     "Town/City": "London",
     "County": "UK",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "ignite nursing": {
-    "Organisation Name": "Ignite Nursing",
-    "Town/City": "Stoke on Trent",
-    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -378555,7 +378401,7 @@
   "improved corporate finance uk ltd.": {
     "Organisation Name": "Improved Corporate Finance UK Ltd.",
     "Town/City": "London",
-    "County": "Marylebone",
+    "County": "Mayfair",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -380722,6 +380568,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "indiya food limited": {
+    "Organisation Name": "INDIYA FOOD LIMITED",
+    "Town/City": "Orpington",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "indiya food limited t/a indiya bar & restaurant": {
     "Organisation Name": "Indiya Food Limited T/A Indiya Bar & Restaurant",
     "Town/City": "Orpington",
@@ -380915,6 +380768,13 @@
     "Organisation Name": "Inductotherm Europe Limited",
     "Town/City": "Droitwich",
     "County": "Worcestershire",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "inductotherm europe ltd": {
+    "Organisation Name": "Inductotherm Europe Ltd",
+    "Town/City": "Droitwich",
+    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -385743,7 +385603,7 @@
   },
   "institute of art and law limited": {
     "Organisation Name": "Institute of Art and Law Limited",
-    "Town/City": "Builth Wells",
+    "Town/City": "Brecon",
     "County": "Powys",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -388732,7 +388592,7 @@
   },
   "international recruitment solutions limited": {
     "Organisation Name": "INTERNATIONAL RECRUITMENT SOLUTIONS LIMITED",
-    "Town/City": "London",
+    "Town/City": "Cardiff",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -397592,6 +397452,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "j&m care ltd": {
+    "Organisation Name": "J&M Care Ltd",
+    "Town/City": "Orton Southgate",
+    "County": "Peterborough",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "j&mhealthcare ltd": {
     "Organisation Name": "J&MHEALTHCARE LTD",
     "Town/City": "Peterborough",
@@ -402177,6 +402044,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "jason gillett groundworks limited": {
+    "Organisation Name": "JASON GILLETT GROUNDWORKS LIMITED",
+    "Town/City": "Oxford",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "jason hylton court nursing home": {
     "Organisation Name": "Jason Hylton Court Nursing Home",
     "Town/City": "Swadlincote",
@@ -402880,13 +402754,6 @@
   "jays fruit & veg ltd": {
     "Organisation Name": "Jays Fruit & Veg Ltd",
     "Town/City": "London",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "jays homecare ltd": {
-    "Organisation Name": "Jays Homecare Ltd",
-    "Town/City": "Enfield",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -418718,13 +418585,6 @@
     "Type & Rating": "",
     "Route": "Worker (A rating)"
   },
-  "karahi kingh ltd": {
-    "Organisation Name": "KARAHI KINGH LTD",
-    "Town/City": "Birmingham",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "karahi kins village ltd": {
     "Organisation Name": "KARAHI KINS VILLAGE LTD",
     "Town/City": "BIRMINGHAM",
@@ -421434,13 +421294,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "kchicken ltd t/a slim chickens": {
-    "Organisation Name": "KChicken Ltd T/A Slim Chickens",
-    "Town/City": "Norwich",
-    "County": "Norfolk",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "kci medical limited": {
     "Organisation Name": "KCI Medical Limited",
     "Town/City": "Loughborough",
@@ -421515,6 +421368,13 @@
     "Organisation Name": "KCuisine LLP",
     "Town/City": "Colton",
     "County": "Norfolk",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "kd accessories ltd": {
+    "Organisation Name": "KD ACCESSORIES LTD",
+    "Town/City": "London",
+    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -431913,6 +431773,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "kliklok international limited": {
+    "Organisation Name": "Kliklok International Limited",
+    "Town/City": "Bristol",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "klimato ltd": {
     "Organisation Name": "Klimato ltd",
     "Town/City": "London",
@@ -438941,6 +438808,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "kvp medicare limited t/a birch pharmacy": {
+    "Organisation Name": "KVP Medicare Limited T/A Birch Pharmacy",
+    "Town/City": "Letchworth Garden City",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "kvr enterprises limited": {
     "Organisation Name": "KVR Enterprises Limited",
     "Town/City": "Broadclyst",
@@ -443721,13 +443595,6 @@
     "County": "Hertfordshire",
     "Type & Rating": "",
     "Route": "Worker (A rating)"
-  },
-  "landmark builders limited": {
-    "Organisation Name": "Landmark Builders Limited",
-    "Town/City": "Ickenham",
-    "County": "Uxbridge",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
   },
   "landmark care homes ltd": {
     "Organisation Name": "Landmark Care Homes Ltd",
@@ -451709,6 +451576,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "levent borek fitzrovia": {
+    "Organisation Name": "LEVENT BOREK FITZROVIA",
+    "Town/City": "LONDON",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "leveon accounting solution limited": {
     "Organisation Name": "LeVeon Accounting Solution Limited",
     "Town/City": "London",
@@ -457467,7 +457341,7 @@
     "Organisation Name": "Little Acre Care Home",
     "Town/City": "Wigton",
     "County": "",
-    "Type & Rating": "Worker (A rating)",
+    "Type & Rating": "Worker (B rating)",
     "Route": "Skilled Worker"
   },
   "little agnes nursery": {
@@ -467139,7 +467013,7 @@
   },
   "louisa homecare ltd": {
     "Organisation Name": "Louisa Homecare ltd",
-    "Town/City": "Trowbridge",
+    "Town/City": "Westbury",
     "County": "Wiltshire",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -479053,8 +478927,8 @@
   },
   "maharaja hospitality limited": {
     "Organisation Name": "MAHARAJA HOSPITALITY LIMITED",
-    "Town/City": "Hounslow",
-    "County": "London",
+    "Town/City": "Baldock",
+    "County": "England",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -479681,13 +479555,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "mail link uk ltd": {
-    "Organisation Name": "MAIL LINK UK LTD",
-    "Town/City": "Slough",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "mailchain limited": {
     "Organisation Name": "Mailchain Limited",
     "Town/City": "London",
@@ -480083,6 +479950,13 @@
   "majestic flavours ltd": {
     "Organisation Name": "MAJESTIC FLAVOURS LTD",
     "Town/City": "Scotland",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "majestic grounds maintenance ltd": {
+    "Organisation Name": "Majestic Grounds Maintenance Ltd",
+    "Town/City": "Royston",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -496075,6 +495949,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "meadowgarth ltd": {
+    "Organisation Name": "MEADOWGARTH LTD",
+    "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "meadowrose scientific ltd": {
     "Organisation Name": "Meadowrose Scientific LTD",
     "Town/City": "Reading",
@@ -500480,7 +500361,7 @@
   },
   "meraj limited": {
     "Organisation Name": "Meraj Limited",
-    "Town/City": "London",
+    "Town/City": "Brentford",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -501589,7 +501470,7 @@
     "Town/City": "London",
     "County": "",
     "Type & Rating": "Worker (A rating)",
-    "Route": "Global Business Mobility: Senior or Specialist Worker"
+    "Route": "Skilled Worker"
   },
   "merranti accounting ltd": {
     "Organisation Name": "Merranti Accounting Ltd",
@@ -504689,13 +504570,6 @@
     "Organisation Name": "Mia Diamonds Limited",
     "Town/City": "London",
     "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "mia ecgoing travel limited": {
-    "Organisation Name": "MIA Ecgoing Travel Limited",
-    "Town/City": "Reading",
-    "County": "Berkshire",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -509105,6 +508979,13 @@
   "mind tools ltd": {
     "Organisation Name": "Mind Tools Ltd",
     "Town/City": "Edinburgh",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "mind3 ltd": {
+    "Organisation Name": "MIND3 LTD",
+    "Town/City": "BROMLEY",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -517018,6 +516899,13 @@
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
+  },
+  "mondeum capital (uk) limited": {
+    "Organisation Name": "MONDEUM CAPITAL (UK) LIMITED",
+    "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Global Business Mobility: Senior or Specialist Worker"
   },
   "mondi plc": {
     "Organisation Name": "Mondi PLC",
@@ -525083,13 +524971,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "mr wang edinburgh ltd t/a casserole wang": {
-    "Organisation Name": "MR WANG EDINBURGH LTD T/A CASSEROLE WANG",
-    "Town/City": "EDINBURGH",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "mr wasim abbas t/a best one newsagents": {
     "Organisation Name": "Mr Wasim Abbas T/A Best One Newsagents",
     "Town/City": "Colwyn Bay",
@@ -526773,7 +526654,7 @@
   "msk titan solutions ltd": {
     "Organisation Name": "MSK TITAN SOLUTIONS LTD",
     "Town/City": "Glasgow",
-    "County": "",
+    "County": "South Lanarkshire",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -532464,7 +532345,7 @@
   "mzk associates ltd": {
     "Organisation Name": "MZK ASSOCIATES LTD",
     "Town/City": "Glasgow",
-    "County": "",
+    "County": "Scotland",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -546881,13 +546762,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "next generation construction ltd": {
-    "Organisation Name": "Next Generation Construction Ltd",
-    "Town/City": "Slough",
-    "County": "",
-    "Type & Rating": "Worker (B rating)",
-    "Route": "Skilled Worker"
-  },
   "next generation ict ltd (ta fractional teams)": {
     "Organisation Name": "Next Generation ICT LTD (TA Fractional Teams)",
     "Town/City": "London",
@@ -547283,6 +547157,13 @@
   "nexudus limited": {
     "Organisation Name": "Nexudus Limited",
     "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "nexum partners limited": {
+    "Organisation Name": "NEXUM Partners Limited",
+    "Town/City": "Gatwick",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -547830,6 +547711,13 @@
     "Organisation Name": "NGG & More Limited",
     "Town/City": "Southampton",
     "County": "Hampshire",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "nghtingale care limited t/a woodlands ridge nursing home": {
+    "Organisation Name": "NGHTINGALE CARE LIMITED T/A WOODLANDS RIDGE NURSING HOME",
+    "Town/City": "SOUTHAMPTON",
+    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -554686,13 +554574,6 @@
     "Type & Rating": "Temporary Worker (A rating)",
     "Route": "Religious Worker"
   },
-  "north london spice ltd t/a bombay rickshaw": {
-    "Organisation Name": "North London Spice Ltd T/A Bombay Rickshaw",
-    "Town/City": "London",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "north london stores": {
     "Organisation Name": "North london stores",
     "Town/City": "LONDON",
@@ -555855,6 +555736,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "northern star trading ltd": {
+    "Organisation Name": "Northern Star Trading Ltd",
+    "Town/City": "Glasgow",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "northern star trading ltd t/a cosmo st enoch": {
     "Organisation Name": "Northern Star Trading Ltd t/a COSMO ST Enoch",
     "Town/City": "Glasgow",
@@ -555892,7 +555780,7 @@
   },
   "northern wolf trading company limited": {
     "Organisation Name": "Northern Wolf Trading Company Limited",
-    "Town/City": "Liverpool",
+    "Town/City": "Birkenhead",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -557517,6 +557405,13 @@
   "nova innovation ltd": {
     "Organisation Name": "Nova Innovation Ltd",
     "Town/City": "Edinburgh",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "nova marine carriers uk limited": {
+    "Organisation Name": "NOVA MARINE CARRIERS UK LIMITED",
+    "Town/City": "London",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -566999,13 +566894,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "oliver services ltd": {
-    "Organisation Name": "OLIVER SERVICES LTD",
-    "Town/City": "Willenhall",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "oliver sweeney uk limited": {
     "Organisation Name": "Oliver Sweeney UK Limited",
     "Town/City": "London",
@@ -567296,13 +567184,6 @@
   "olympus dairy uk ltd": {
     "Organisation Name": "Olympus Dairy UK Ltd",
     "Town/City": "Wolverhampton",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "olympus opco ltd": {
-    "Organisation Name": "Olympus Opco Ltd",
-    "Town/City": "Colchester",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -570319,7 +570200,7 @@
   },
   "onix solutions limited": {
     "Organisation Name": "Onix Solutions Limited",
-    "Town/City": "London",
+    "Town/City": "LONDON",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -576778,13 +576659,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "otto parade limited": {
-    "Organisation Name": "Otto Parade Limited",
-    "Town/City": "Chislehurst",
-    "County": "Kent",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "otto uha ltd": {
     "Organisation Name": "OTTO UHA LTD",
     "Town/City": "Chorley",
@@ -576903,13 +576777,6 @@
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "International Sportsperson"
-  },
-  "ounje adun ltd (africfood)": {
-    "Organisation Name": "Ounje Adun Ltd (Africfood)",
-    "Town/City": "Cambridge",
-    "County": "Cambridgeshire",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
   },
   "ouno creative": {
     "Organisation Name": "Ouno Creative",
@@ -593564,6 +593431,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "perfetti van melle - pvm uk limited": {
+    "Organisation Name": "Perfetti Van Melle - PVM UK Limited",
+    "Town/City": "Berkshire",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "perficient uk limited": {
     "Organisation Name": "Perficient UK Limited",
     "Town/City": "Oxford",
@@ -593603,6 +593477,13 @@
     "Organisation Name": "Perform Workshops Ltd.",
     "Town/City": "London",
     "County": "LONDON",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "performance consultants (international) ltd": {
+    "Organisation Name": "PERFORMANCE CONSULTANTS (INTERNATIONAL) LTD",
+    "Town/City": "London",
+    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -603840,13 +603721,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "platinum care homes (stanwell) ltd": {
-    "Organisation Name": "Platinum Care Homes (Stanwell) Ltd",
-    "Town/City": "Stanwell",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "platinum care limited": {
     "Organisation Name": "PLATINUM CARE LIMITED",
     "Town/City": "Hertford",
@@ -611295,10 +611169,10 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "precision ortho labs ltd (t/as -precision full service dental / @pfsdental": {
-    "Organisation Name": "Precision Ortho Labs Ltd (T/AS -Precision Full Service Dental / @pfsdental",
+  "precision ortho labs ltd (t/as -pfsdental)": {
+    "Organisation Name": "Precision Ortho Labs Ltd (T/AS -PFSDental)",
     "Town/City": "Cardiff",
-    "County": "",
+    "County": "Cardiff",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -613677,13 +613551,6 @@
   },
   "pretty 1098 limited t/a stewton house nursing home": {
     "Organisation Name": "Pretty 1098 Limited T/A Stewton House Nursing Home",
-    "Town/City": "Louth",
-    "County": "Lincolnshire",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "pretty 1098 ltd": {
-    "Organisation Name": "Pretty 1098 Ltd",
     "Town/City": "Louth",
     "County": "Lincolnshire",
     "Type & Rating": "Worker (A rating)",
@@ -621865,6 +621732,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "psj physiotherapy ltd": {
+    "Organisation Name": "PSJ PHYSIOTHERAPY LTD",
+    "Town/City": "Leicester",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "psk cheltenham ltd": {
     "Organisation Name": "PSK Cheltenham Ltd",
     "Town/City": "Cheltenham",
@@ -623254,13 +623128,6 @@
   "pure care services limited": {
     "Organisation Name": "PURE CARE SERVICES LIMITED",
     "Town/City": "West Bromwich",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "pure care support limited": {
-    "Organisation Name": "Pure Care Support Limited",
-    "Town/City": "Wolverhampton",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -626639,13 +626506,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "qsr fuel ltd t/a  freshly baked ltd": {
-    "Organisation Name": "QSR FUEL LTD T/a  FRESHLY BAKED LTD",
-    "Town/City": "East Sussex",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "qsr trading limited": {
     "Organisation Name": "QSR Trading Limited",
     "Town/City": "Meriden",
@@ -627882,13 +627742,6 @@
     "Organisation Name": "QuantSpark Limited",
     "Town/City": "London",
     "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "quantspark ltd": {
-    "Organisation Name": "QuantSpark Ltd",
-    "Town/City": "London",
-    "County": "London",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -637447,6 +637300,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "rapport home furnishings limited": {
+    "Organisation Name": "Rapport Home Furnishings Limited",
+    "Town/City": "Luton",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "raps foods ltd t/a sushi maguro": {
     "Organisation Name": "RAPS FOODS LTD T/A Sushi Maguro",
     "Town/City": "London",
@@ -639722,13 +639582,6 @@
     "Type & Rating": "Temporary Worker (A rating)",
     "Route": "Religious Worker"
   },
-  "rccg praise embassy": {
-    "Organisation Name": "RCCG Praise Embassy",
-    "Town/City": "Slough.",
-    "County": "Slough",
-    "Type & Rating": "",
-    "Route": "Worker (A rating)"
-  },
   "rccg restoration chapel": {
     "Organisation Name": "RCCG Restoration Chapel",
     "Town/City": "North Shields",
@@ -639824,13 +639677,6 @@
     "Organisation Name": "RCH CARE HOMES LIMITED",
     "Town/City": "Essex",
     "County": "England",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "rch-care limited": {
-    "Organisation Name": "RCH-Care Limited",
-    "Town/City": "Wellingborough",
-    "County": "Northamptonshire",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -645699,6 +645545,13 @@
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
+  },
+  "rehoboth international ministries": {
+    "Organisation Name": "REHOBOTH INTERNATIONAL MINISTRIES",
+    "Town/City": "LONDON",
+    "County": "ENGLAND",
+    "Type & Rating": "Temporary Worker (A rating)",
+    "Route": "Charity Worker"
   },
   "rehoboth property international limited": {
     "Organisation Name": "Rehoboth Property International Limited",
@@ -656200,6 +656053,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "rk dunblane ltd t/a mr singhs india gate": {
+    "Organisation Name": "RK Dunblane Ltd t/a Mr Singhs India Gate",
+    "Town/City": "Dunblane",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "rk food limited t/a the burgerzzz": {
     "Organisation Name": "RK FOOD LIMITED T/A THE BURGERZZZ",
     "Town/City": "Airdrie",
@@ -663032,6 +662892,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "rowland brothers international ltd": {
+    "Organisation Name": "Rowland Brothers International Ltd",
+    "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "rowland hamilton limited t/a regent guest house": {
     "Organisation Name": "ROWLAND HAMILTON LIMITED T/A REGENT GUEST HOUSE",
     "Town/City": "Essex",
@@ -667493,7 +667360,7 @@
   },
   "rv & co uk ltd": {
     "Organisation Name": "RV & Co UK Ltd",
-    "Town/City": "Ilford",
+    "Town/City": "Sutton",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -671471,6 +671338,13 @@
     "Organisation Name": "SAB PRIVATE LIMITED",
     "Town/City": "London",
     "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "sab professional fm ltd": {
+    "Organisation Name": "SAB Professional FM Ltd",
+    "Town/City": "Ilford",
+    "County": "Essex",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -693356,13 +693230,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Tier 2 Ministers of Religion"
   },
-  "seventy four healthcare limited": {
-    "Organisation Name": "Seventy Four Healthcare Limited",
-    "Town/City": "Hull",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "seventy7 group": {
     "Organisation Name": "seventy7 Group",
     "Town/City": "London",
@@ -710354,8 +710221,8 @@
   },
   "sk hynix uk limited": {
     "Organisation Name": "SK HYNIX UK LIMITED",
-    "Town/City": "Weybridge",
-    "County": "Surrey",
+    "Town/City": "Staines-Upon-Thames",
+    "County": "Middlesex",
     "Type & Rating": "Worker (A rating)",
     "Route": "Global Business Mobility: Senior or Specialist Worker"
   },
@@ -723683,6 +723550,13 @@
   "south wales education centre limited": {
     "Organisation Name": "South Wales Education Centre Limited",
     "Town/City": "Cardiff",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "south wales electrical training ltd": {
+    "Organisation Name": "South Wales Electrical Training Ltd",
+    "Town/City": "Port Talbot",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -740277,13 +740151,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "station hotel newcastle ltd": {
-    "Organisation Name": "station hotel newcastle ltd",
-    "Town/City": "Newcastle upon tyne",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "station house surgery": {
     "Organisation Name": "Station House Surgery",
     "Town/City": "Kendal",
@@ -741137,6 +741004,13 @@
     "County": "Aberdeenshire",
     "Type & Rating": "Temporary Worker (A rating)",
     "Route": "Religious Worker"
+  },
+  "stellanor datacenters uk limited": {
+    "Organisation Name": "Stellanor Datacenters UK Limited",
+    "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
   },
   "stellantis &you uk limited": {
     "Organisation Name": "Stellantis &You UK Limited",
@@ -742037,13 +741911,6 @@
   "sterling enterprises limited": {
     "Organisation Name": "STERLING ENTERPRISES LIMITED",
     "Town/City": "LONDON",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "sterling essence care ltd": {
-    "Organisation Name": "STERLING ESSENCE CARE LTD",
-    "Town/City": "Benfleet",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -743823,13 +743690,6 @@
     "Organisation Name": "STONELEIGH CARE HOME LIMITED",
     "Town/City": "DUDLEY",
     "County": "WEST MIDLANDS",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "stoneleigh residential care home": {
-    "Organisation Name": "Stoneleigh Residential Care Home",
-    "Town/City": "Weston super Mare",
-    "County": "Somerset",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -754473,13 +754333,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "sushila sushi limited": {
-    "Organisation Name": "Sushila Sushi Limited",
-    "Town/City": "Dorset",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "sushishop london ltd": {
     "Organisation Name": "SUSHISHOP LONDON LTD",
     "Town/City": "london",
@@ -755344,13 +755197,6 @@
   "sva car lamps & body panels": {
     "Organisation Name": "SVA CAR LAMPS & BODY PANELS",
     "Town/City": "Wembley",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "sva madras kitchen gb limited": {
-    "Organisation Name": "SVA MADRAS KITCHEN GB LIMITED",
-    "Town/City": "London",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -758162,13 +758008,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "sygal limited": {
-    "Organisation Name": "Sygal Limited",
-    "Town/City": "London",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "sygna (emea) limited": {
     "Organisation Name": "Sygna (EMEA) Limited",
     "Town/City": "London",
@@ -760757,13 +760596,6 @@
     "Town/City": "Recovery & Storage",
     "County": "Oldham",
     "Type & Rating": "Lancashire",
-    "Route": "Worker (A rating)"
-  },
-  "t": {
-    "Organisation Name": "T",
-    "Town/City": "C & J2 Ltd",
-    "County": "Lisburn",
-    "Type & Rating": "",
     "Route": "Worker (A rating)"
   },
   "t-a-x.online ltd": {
@@ -765438,13 +765270,6 @@
   "tassomai ltd": {
     "Organisation Name": "Tassomai Ltd",
     "Town/City": "London",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "taste africana ltd": {
-    "Organisation Name": "Taste Africana Ltd",
-    "Town/City": "Leigh",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -774112,13 +773937,6 @@
     "Organisation Name": "TGH CONSTRUCTION LTD",
     "Town/City": "ENFIELD",
     "County": "MIDDLESEX",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "tgi life sciences limited": {
-    "Organisation Name": "TGI Life Sciences Limited",
-    "Town/City": "Crawley",
-    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -786890,6 +786708,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "the johnson partnership": {
+    "Organisation Name": "The Johnson Partnership",
+    "Town/City": "Nottingham",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "the joint arab-british chamber of commerce": {
     "Organisation Name": "The Joint Arab-British Chamber of Commerce",
     "Town/City": "London",
@@ -788724,13 +788549,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "the magnet bar (derry) ltd": {
-    "Organisation Name": "The Magnet Bar (Derry) Ltd",
-    "Town/City": "Derry",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "the magpie cafe ltd": {
     "Organisation Name": "The Magpie Cafe Ltd",
     "Town/City": "Whitby",
@@ -789911,13 +789729,6 @@
     "Organisation Name": "The Mount Dental Practice",
     "Town/City": "Hemsworth",
     "County": "Yorkshire",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "the mount hotel country manor": {
-    "Organisation Name": "The Mount Hotel Country Manor",
-    "Town/City": "Wolverhampton",
-    "County": "West Midlands",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -791680,7 +791491,7 @@
   },
   "the p&b retailers ltd": {
     "Organisation Name": "THE P&B RETAILERS LTD",
-    "Town/City": "Worle",
+    "Town/City": "Bristol",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -791856,6 +791667,13 @@
   "the park surgery": {
     "Organisation Name": "The Park Surgery",
     "Town/City": "HERNE BAY",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "the park tower knightsbridge": {
+    "Organisation Name": "The Park Tower Knightsbridge",
+    "Town/City": "London",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -794065,6 +793883,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "the redeemed christian church of god praise embassy eton wick": {
+    "Organisation Name": "THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE EMBASSY ETON WICK",
+    "Town/City": "Windsor",
+    "County": "Windsor and Maidenhead",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Tier 2 Ministers of Religion"
+  },
   "the redeemed christian church of god praise palace": {
     "Organisation Name": "THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE PALACE",
     "Town/City": "Northampton",
@@ -795731,6 +795556,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "the skincare sanctuary ltd": {
+    "Organisation Name": "The Skincare Sanctuary Ltd",
+    "Town/City": "Windsor",
+    "County": "Berkshire",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "the sky farm shop ltd": {
     "Organisation Name": "THE SKY FARM SHOP LTD",
     "Town/City": "Manchester",
@@ -796203,6 +796035,13 @@
   "the sports consultancy ltd": {
     "Organisation Name": "The Sports Consultancy Ltd",
     "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "the sports council for wales - trading as sport wales": {
+    "Organisation Name": "The Sports Council for Wales - trading as Sport Wales",
+    "Town/City": "Cardiff",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -801940,13 +801779,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "thoughtful consultancy limited t/a roundhay digital": {
-    "Organisation Name": "Thoughtful Consultancy limited t/a Roundhay Digital",
-    "Town/City": "Hove",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "thoughtin ltd": {
     "Organisation Name": "THOUGHTIN LTD",
     "Town/City": "LONDON",
@@ -803546,6 +803378,13 @@
   "tiger cuisine ltd": {
     "Organisation Name": "TIGER CUISINE LTD",
     "Town/City": "Chorley",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "tiger developments limited": {
+    "Organisation Name": "Tiger Developments Limited",
+    "Town/City": "London",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -811012,13 +810851,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "town tea cafe ltd": {
-    "Organisation Name": "Town Tea Cafe Ltd",
-    "Town/City": "Hayes",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "town thorns care limited": {
     "Organisation Name": "Town Thorns Care Limited",
     "Town/City": "Shrewsbury",
@@ -812381,6 +812213,13 @@
     "Organisation Name": "Trafford Joinery Limited",
     "Town/City": "MANCHESTER",
     "County": "Greater Manchester",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "trafford leisure cic": {
+    "Organisation Name": "Trafford Leisure CIC",
+    "Town/City": "Manchester",
+    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -815247,13 +815086,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "tribez ltd t/a tribez steak and grill": {
-    "Organisation Name": "Tribez Ltd t/a Tribez Steak and Grill",
-    "Town/City": "Blackburn",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "tribhuvan limited t/a vatavaran": {
     "Organisation Name": "Tribhuvan Limited T/a Vatavaran",
     "Town/City": "London",
@@ -816786,13 +816618,6 @@
     "County": "",
     "Type & Rating": "Temporary Worker (A rating)",
     "Route": "Religious Worker"
-  },
-  "trishi enterprise limited": {
-    "Organisation Name": "TRISHI ENTERPRISE LIMITED",
-    "Town/City": "Oxford",
-    "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
   },
   "trishla foods limited t/a natraj": {
     "Organisation Name": "Trishla Foods Limited T/A Natraj",
@@ -835400,6 +835225,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "v7 am limited": {
+    "Organisation Name": "V7 AM Limited",
+    "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "v7 local store": {
     "Organisation Name": "V7 LOCAL STORE",
     "Town/City": "LONDON",
@@ -835960,6 +835792,13 @@
     "Type & Rating": "Midlothian",
     "Route": "Worker (A rating)"
   },
+  "valectrix ltd": {
+    "Organisation Name": "VALECTRIX LTD",
+    "Town/City": "Harrow",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "valefresco limited": {
     "Organisation Name": "Valefresco Limited",
     "Town/City": "Worcestershire",
@@ -836487,7 +836326,7 @@
   },
   "valohai limited": {
     "Organisation Name": "Valohai Limited",
-    "Town/City": "London",
+    "Town/City": "Warwick",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -836497,7 +836336,7 @@
     "Town/City": "Reading",
     "County": "Berkshire",
     "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
+    "Route": "Global Business Mobility: Senior or Specialist Worker"
   },
   "valor automotives limited": {
     "Organisation Name": "Valor Automotives Limited",
@@ -838699,8 +838538,8 @@
   },
   "vd shops ltd tas barneys": {
     "Organisation Name": "VD Shops Ltd TAs Barneys",
-    "Town/City": "Inverness",
-    "County": "",
+    "Town/City": "Invergordon",
+    "County": "Scotland",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -840086,6 +839925,13 @@
   "venn apps ltd": {
     "Organisation Name": "Venn Apps Ltd",
     "Town/City": "London",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "venn care ltd": {
+    "Organisation Name": "Venn Care Ltd",
+    "Town/City": "Devon",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -842302,13 +842148,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "vggn limited": {
-    "Organisation Name": "VGGN Limited",
-    "Town/City": "Nutley",
-    "County": "Uckfield",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "vgo capital partners llp": {
     "Organisation Name": "VGO Capital Partners LLP",
     "Town/City": "London",
@@ -844154,6 +843993,13 @@
     "Organisation Name": "Viking Optical Ltd",
     "Town/City": "Halesworth",
     "County": "Suffolk",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "viking supplynet ltd.": {
+    "Organisation Name": "Viking SupplyNet Ltd.",
+    "Town/City": "Epworth",
+    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -846961,6 +846807,13 @@
     "Organisation Name": "Visualsoft Limited",
     "Town/City": "Thornaby",
     "County": "Stockton-on-Tees",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "visualwind": {
+    "Organisation Name": "Visualwind",
+    "Town/City": "Sheffield",
+    "County": "South Yorkshire",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -850074,8 +849927,8 @@
   },
   "vrd networkers limited": {
     "Organisation Name": "VRD Networkers Limited",
-    "Town/City": "Rickmansworth",
-    "County": "Herts",
+    "Town/City": "Amersham",
+    "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -863239,13 +863092,6 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
-  "white chilli ltd ta indian villa": {
-    "Organisation Name": "WHITE CHILLI LTD TA INDIAN VILLA",
-    "Town/City": "Motherwell",
-    "County": "Lanarkshire",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
   "white cliffs medical centre": {
     "Organisation Name": "White Cliffs Medical Centre",
     "Town/City": "Dover",
@@ -863677,13 +863523,6 @@
     "Organisation Name": "White Rose Restaurant Ltd",
     "Town/City": "London",
     "County": "",
-    "Type & Rating": "Worker (A rating)",
-    "Route": "Skilled Worker"
-  },
-  "white skye limited": {
-    "Organisation Name": "White Skye Limited",
-    "Town/City": "Portadown",
-    "County": "Craigavon",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
@@ -873473,6 +873312,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "worqcompany uk ltd": {
+    "Organisation Name": "WORQCOMPANY UK LTD",
+    "Town/City": "Harrow",
+    "County": "Greater London",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "worry+peace technology limited": {
     "Organisation Name": "Worry+Peace Technology Limited",
     "Town/City": "High Wycombe",
@@ -878390,6 +878236,13 @@
   "yatton mastor & co ltd": {
     "Organisation Name": "YATTON MASTOR & CO LTD",
     "Town/City": "Bristol",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "yatton mastor & co ltd/imperial spice": {
+    "Organisation Name": "YATTON MASTOR & CO LTD/Imperial Spice",
+    "Town/City": "Avon",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
@@ -886360,6 +886213,13 @@
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
   },
+  "zetta elite u.k. limited": {
+    "Organisation Name": "ZETTA ELITE U.K. LIMITED",
+    "Town/City": "Dundee",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
   "zeugma kitchen ltd": {
     "Organisation Name": "ZEUGMA KITCHEN LTD",
     "Town/City": "London",
@@ -888575,6 +888435,13 @@
   "zumi market limited": {
     "Organisation Name": "ZUMI MARKET LIMITED",
     "Town/City": "LIVERPOOL",
+    "County": "",
+    "Type & Rating": "Worker (A rating)",
+    "Route": "Skilled Worker"
+  },
+  "zumin limited t/a the strand hotel": {
+    "Organisation Name": "ZUMIN LIMITED t/a THE STRAND HOTEL",
+    "Town/City": "EASTBOURNE",
     "County": "",
     "Type & Rating": "Worker (A rating)",
     "Route": "Skilled Worker"
